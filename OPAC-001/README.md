@@ -1,5 +1,7 @@
 # OPAC-001 · Research handover
 
+**This folder is an earlier checkpoint.** The finished paper and the complete verification, with all 10,423 wires, are in [solution/](../solution/).
+
 **Simon Watts · 23 December 2026 · Working draft**
 
 [Read the paper](OPAC-001-Unified-Draft-8869.pdf) · [Claude handover](OPAC-001-Claude-Handover.md) · [Technical review](audit/REVIEW.md) · [Lean declaration index](manuscript/declarations.tsv) · [Pending addresses](progress/pending-8908.tsv)
