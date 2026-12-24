@@ -18,3 +18,10 @@ No theorem statement, proof, author line or bibliography entry was changed.
 **Public release, 23 December 2026**
 1. The draft labels were replaced by "Preprint" and a short availability and licence paragraph was added.
 2. The signed project received a lakefile, a licence file and a README. No Lean source changed.
+
+**Version 2, 24 December 2026**
+1. Section 2.1 has a new paragraph, "Independent work", on the solution by Li, Lin and Zang (arXiv:2612.39290v1).
+2. Their preprint is reference [9]. Later references move up by one, to 35 in all.
+3. The title page and footers carry the version and date.
+
+No theorem statement or proof was changed. Lean files are unchanged. Version 1 is at commit 16fec95.

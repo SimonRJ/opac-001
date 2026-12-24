@@ -3,7 +3,7 @@ import re,fitz
 aux=P('manuscript/main.aux').read_text()
 keys=list(dict.fromkeys(k.strip() for g in re.findall(r'\\citation\{([^}]+)\}',aux) for k in g.split(',')))
 refs=re.findall(r'\\bibcite\{([^}]+)\}\{(\d+)\}',aux)
-assert refs==[(k,str(i)) for i,k in enumerate(keys,1)] and len(keys)==34
+assert refs==[(k,str(i)) for i,k in enumerate(keys,1)] and len(keys)==35
 doc=fitz.open('manuscript/main.pdf')
 links=[l for p in doc for l in p.get_links() if l.get('nameddest','').startswith('cite.')]
 assert {l['nameddest'][5:] for l in links}==set(keys)

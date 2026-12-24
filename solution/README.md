@@ -1,11 +1,13 @@
 # OPAC-001 and Ramanujan's Partition Congruences
 ## Explicit Bijections, Optimal Rank and Crank Cycles, and Formal Verification
 
-Simon Watts · Preprint · 23 December 2026
+Simon Watts · Preprint, version 2 · 24 December 2026 (version 1: 23 December 2026)
 
 **[Read the paper (PDF, 87 pages)](manuscript/main.pdf)** · [Interactive explanation](https://simonrj.github.io/read/opac-001.html) · [Lean viewer](https://simonrj.github.io/lean/#opac-001) · [Problem page and films](https://simonrj.github.io/problems/opac-001.html)
 
 For partitions of 5k + 4 and 7k + 5 the paper constructs explicit permutations that advance Dyson's rank by one modulo 5 and 7. Every orbit has length exactly 5 or 7, and conjugation reverses the permutation. The construction does not assume that the rank classes have equal size.
+
+Mohan Li, Hongshu Lin and Wenston J. T. Zang solved the same problem independently in [arXiv:2612.39290](https://arxiv.org/abs/2612.39290), submitted on 23 December 2026.
 
 This preprint has not been refereed. A single geometric move that works on every diagram, without a signed walk or counting, remains open.
 

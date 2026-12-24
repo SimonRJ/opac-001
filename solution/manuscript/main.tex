@@ -30,13 +30,14 @@
 \clubpenalty=9000
 \widowpenalty=9000
 
-\fancyfoot[L]{\footnotesize\color{ink}Preprint}
-\fancyfoot[R]{\footnotesize 23 December 2026}
+\fancyfoot[L]{\footnotesize\color{ink}Preprint, version 2}
+\fancyfoot[R]{\footnotesize 24 December 2026}
 \setcounter{tocdepth}{1}
 \title{\bfseries\Large OPAC-001 and Ramanujan's Partition Congruences:\\[4pt]
 Explicit Bijections, Optimal Rank and Crank Cycles,\\[3pt] and Formal Verification}
 \author{Simon Watts}
-\date{\small Preprint \enspace$\cdot$\enspace 23 December 2026}
+\date{\small Preprint, version 2 \enspace$\cdot$\enspace 24 December 2026\\[2pt]
+First version 23 December 2026}
 \newcommand{\gridfloor}[1]{\lfloor #1\rfloor}
 \newcommand{\gridceil}[1]{\lceil #1\rceil}
 % keep a statement's link target on the page of its heading
@@ -346,6 +347,17 @@ that the cycles it preserves are precisely those whose seed in
 residue zero is self-conjugate. 
 The action depends on the port order, so the construction does
 not single out a unique symmetry of Ferrers diagrams.
+
+\paragraph{Independent work.}
+Li, Lin and Zang~\cite{LLZ} solved the same problem independently, in a
+preprint submitted to arXiv on 23 December 2026. The first version of
+this paper has the same date and was completed without knowledge of
+theirs. Their cycles satisfy the three laws of Theorem~\ref{thm:main}
+and come from a threshold form of Dyson's row and column symmetry with
+a matching on even cycles. At size nine theirs sends \((7,2)\) to
+\((3,1^6)\), whereas \(f(7,2)=(8,1)\). They also construct explicit
+crank cycles modulo five, seven and eleven without assuming equal class
+sizes, and deduce congruences for spt-functions. Neither is done here.
 
 \paragraph{What can be reused?}
 The signed walks use the specific rank identities and triangular
@@ -5122,6 +5134,11 @@ F. Breuer, D. Eichhorn and B. Kronholm,
 Polyhedral geometry, supercranks, and combinatorial witnesses of
 congruences for partitions into three parts,
 \href{https://arxiv.org/abs/1508.00397}{arXiv:1508.00397}.
+
+\bibitem{LLZ}
+M. Li, H. Lin and W. J. T. Zang,
+\emph{Explicit bijections of Ramanujan congruences based on rank and
+crank}, preprint, \href{https://arxiv.org/abs/2612.39290v1}{arXiv:2612.39290v1}, 2026.
 
 \bibitem{Garvan}
 F.~G. Garvan, A new approach to the Dyson rank conjectures,
